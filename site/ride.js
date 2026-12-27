@@ -3,10 +3,11 @@ const { C, g } = A;
 const $ = (id) => document.getElementById(id);
 
 const stops = [
-  { name: "All aboard!", when: "Line 11, Dresden", color: C.yellow, prop: "ticket",
-    text: "I’m Afshin, a software engineer. This tram runs through the places I’ve worked and studied. My skills get on along the way, and you’re the driver." },
+  { name: "Computer engineering", when: "2019 – 2023 · BSc", color: C.blue, prop: "ticket",
+    text: "The first stop: algorithms, software engineering, and teaching other students as an assistant.",
+    stats: [["1st", "of about 100 after year three"], ["11", "teaching assistant roles"]], skills: ["Algorithms", "Databases", "Teaching"] },
   { name: "Ostadkar", when: "Aug 2021 – Mar 2022 · Frontend Developer", color: C.yellow, prop: "house",
-    text: "Where it all started: apps for booking home services, for customers and for the back office.",
+    text: "My first engineering job: apps for booking home services, for customers and for the back office.",
     stats: [["7 months", "in an agile team"], ["1", "shared design system"]], skills: ["React", "TypeScript", "Redux", "Storybook", "Jest"] },
   { name: "Balad", when: "Mar – Nov 2022 · Frontend Developer", color: C.yellow, prop: "pin",
     text: "Maps, places and navigation. I built new features, cut loading times and packaged a design system.",
@@ -35,7 +36,7 @@ const stops = [
     text: "I lead the IT team and look after the website, the applications portal and the infrastructure.",
     stats: [["About 5", "people in the team"]], skills: ["Team leadership", "OKRs", "Web security"] },
   { name: "AI engineering", when: "2026 – now · What I’m going deeper into", color: C.mint, prop: "chip",
-    text: "Apps built on language models: retrieval, agents, and the context that makes them reliable.",
+    text: "Apps built on language models, with retrieval, agents and well-chosen context.",
     stats: [["3", "DeepLearning.AI courses completed"]], skills: ["RAG", "AI agents", "LangChain", "Vector databases", "LLM APIs"],
     links: [["See SceneSage", "https://github.com/Afshin-Zanganeh/SceneSage"]] },
   { name: "Say hello!", when: "End of the line, for now", color: C.yellow, prop: "letter",
@@ -43,22 +44,25 @@ const stops = [
     links: [["LinkedIn", "https://www.linkedin.com/in/afshin-zanganeh"], ["GitHub", "https://github.com/Afshin-Zanganeh"]] },
 ];
 
-const GAP = 1000, DECK = 540, STOP_X = 640, END = (stops.length - 1) * GAP;
+const GAP = 1000, DECK = 510, STOP_X = 640, END = (stops.length - 1) * GAP;
+const START = 4 * GAP; // Divar: the ride opens mid-line, so visitors can go back or forward.
 const FAR = 1500, NEAR = 1900, TOP_SPEED = 900;
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const landmarks = (x) => g(x, DECK, 1, g(300, 0, 1.25, A.castle(C.near, C.yellow)) + g(1010, 0, 1.8, A.frauenkirche(C.near, C.yellow)) + g(1560, 0, 1.5, A.hofkirche(C.near, C.yellow)));
+// Shorter posts on phones leave room for the card above.
+const POST = innerWidth < innerHeight * 0.8 ? 98 : 128;
 const sign = (s, i) => {
   const w = Math.max(120, s.name.length * 13.5 + 40);
-  return g(i * GAP + STOP_X + 40, DECK, 1, `<path d="M0 0V-128" stroke="#8b9bb3" stroke-width="6"/><rect x="${-w / 2}" y="-174" width="${w}" height="48" rx="9" fill="${s.color}" stroke="${C.ink}" stroke-width="4"/><text y="-142" font-size="25" text-anchor="middle" fill="${C.ink}">${s.name}</text>`) + g(i * GAP + STOP_X + 260, DECK, 1.15, A.props[s.prop]);
+  return g(i * GAP + STOP_X + 40, DECK, 1, `<path d="M0 0V-${POST}" stroke="#8b9bb3" stroke-width="6"/><rect x="${-w / 2}" y="${-POST - 46}" width="${w}" height="48" rx="9" fill="${s.color}" stroke="${C.ink}" stroke-width="4"/><text y="${-POST - 14}" font-size="25" text-anchor="middle" fill="${C.ink}">${s.name}</text>`) + g(i * GAP + STOP_X + 260, DECK, 1.15, A.props[s.prop]);
 };
 $("scene").innerHTML = `<rect id="sky" x="-1200" width="3600" height="700"/><g id="stars">${A.stars(45, 1200, 380, 29)}</g>
 <circle id="disc" cx="860" r="150"/>
 <g id="far">${[-1, 0, 1, 2].map((i) => g(i * FAR, DECK, 1.3, A.houses(FAR / 1.3, "#1a3860", null, 9))).join("")}</g>
 <g id="near">${[-1, 0, 1, 2].map((i) => landmarks(i * NEAR - 150)).join("")}</g>
-<rect id="river" x="-1200" y="${DECK + 14}" width="3600" height="160"/>
-<g id="track">${g(-1500, DECK, 1, A.bridge(END + 4200, 0, 260))}${stops.map(sign).join("")}</g>
-<g id="tram" style="cursor:pointer">${A.tram("11")}</g>`;
+<rect id="under" x="-1200" y="${DECK}" width="3600" height="90"/><rect id="river" x="-1200" y="${DECK + 71}" width="3600" height="150"/>
+<g id="track">${g(-1500, DECK, 1.15, A.bridge((END + 4200) / 1.15, 230))}${stops.map(sign).join("")}</g>
+<g id="tram" style="cursor:pointer">${A.tram()}</g>`;
 
 // ---- Sky: the ride starts at night and ends at sunrise.
 const mix = (stopsList, t) => {
@@ -70,12 +74,14 @@ const mix = (stopsList, t) => {
 };
 const skyColors = [[0, "#12294a"], [0.5, "#1f3f73"], [0.72, "#5a5f95"], [0.88, "#e98a6b"], [1, "#ffc073"]];
 const riverColors = [[0, "#173a63"], [0.6, "#24507f"], [1, "#5b93b8"]];
+const underColors = [[0, "#0d1f3b"], [0.6, "#1b3a63"], [1, "#8fb4c4"]];
 function drawSky(p) {
   $("sky").setAttribute("fill", mix(skyColors, p));
   $("river").setAttribute("fill", mix(riverColors, p));
+  $("under").setAttribute("fill", mix(underColors, p));
   $("stars").setAttribute("opacity", Math.max(0, 1 - p * 1.5));
-  const rising = p > 0.6;
-  $("disc").setAttribute("cy", rising ? 720 - ((p - 0.6) / 0.4) * 460 : 250 + Math.min(1, p / 0.5) * 470);
+  const rising = p > 0.62;
+  $("disc").setAttribute("cy", rising ? 720 - ((p - 0.62) / 0.38) * 460 : 235 + Math.max(0, Math.min(1, (p - 0.4) / 0.2)) * 485);
   $("disc").setAttribute("fill", rising ? "#fff0a8" : C.yellow);
 }
 
@@ -98,7 +104,7 @@ function show(i) {
   shown = i;
   const s = stops[i], card = $("card");
   card.style.setProperty("--line", s.color);
-  card.innerHTML = `<p class="when">${s.when}</p><h1>${s.name}</h1><p>${s.text}</p>` +
+  card.innerHTML = `<p class="who">Afshin Zanganeh, software engineer</p><p class="when">${s.when}</p><h1>${s.name}</h1><p>${s.text}</p>` +
     (s.stats ? `<dl class="stats">${s.stats.map(([n, l]) => `<div><dt>${l}</dt><dd>${n}</dd></div>`).join("")}</dl>` : "") +
     (s.links ? `<p class="links">${s.links.map(([t, u]) => `<a href="${u}">${t}</a>`).join("")}</p>` : "");
   if (!calm) card.animate([{ transform: "translateY(14px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260, easing: "ease-out" });
@@ -107,7 +113,7 @@ function show(i) {
 }
 
 // ---- Driving
-let pos = 0, speed = 0, target = 0, pedal = 0, dragging = false;
+let pos = START, speed = 0, target = START, pedal = 0, dragging = false;
 const clamp = (v) => Math.max(0, Math.min(END, v));
 const nearest = () => Math.round(target / GAP);
 const started = () => $("hint").classList.add("off");
@@ -140,7 +146,7 @@ const mod = (v, m) => ((v % m) + m) % m;
 function draw() {
   // On narrow screens the scene is cropped at the sides, so keep the tram inside the visible part.
   const visible = Math.min(1200, (700 * innerWidth) / innerHeight), left = (1200 - visible) / 2, narrow = visible < 700;
-  const size = narrow ? 1.15 : 1.7, x = left + (narrow ? 24 : visible * 0.3);
+  const size = narrow ? 1.15 : 1.7, x = 600 - 127 * size; // centred on every screen
   $("far").setAttribute("transform", `translate(${-mod(pos * 0.15, FAR)} 0)`);
   $("near").setAttribute("transform", `translate(${-mod(pos * 0.45, NEAR)} 0)`);
   $("track").setAttribute("transform", `translate(${(narrow ? 560 - STOP_X : x + 254 * size - STOP_X) - pos} 0)`);

@@ -8,7 +8,7 @@ export const hofkirche=(f,l)=>`<g fill="${f}"><path d="M-120 0V-44H-112V-62H-20V
 export const castle=(f,l)=>`<g fill="${f}"><path d="M-70 0V-52L-50-72H-14V-128H14V-72H70L90-52V0Z"/><path d="M-18-128H18V-134H-18ZM-13-134C-16-152-6-156-5-164H5C6-156 16-152 13-134ZM-5-164h10l-4-44h-2Z"/></g><g fill="${l}"><circle cy="-108" r="7"/></g>`
 export const opera=(f,l)=>`<g fill="${f}"><path d="M-90 0V-40H-74V-58H74V-40H90V0Z"/><path d="M-46-58V-76H46V-58ZM-16-76V-90H16V-76Z"/><path d="M-10-90l4-9 5 4 5-8 6 13Z"/></g><g fill="${l}">${[-66,-46,-26,-6,14,34,54].map(x=>`<path d="M${x}-6V-24a6 6 0 0 1 12 0V-6Z"/>`).join('')}</g>`
 export const houses=(w,f,l,seed=3)=>{let x=0,o='',k=seed;while(x<w){k=(k*16807)%2147483647;const a=34+k%34,h=34+(k>>5)%44,gable=k%3;o+=`<path fill="${f}" d="M${x} 0V-${h}${gable?`L${x+a/2}-${h+16+k%9} ${x+a}-${h}`:`H${x+a}`}V0Z"/>`+(!l?'':wins(x+7,-h+7,Math.floor((a-10)/11),Math.floor((h-8)/14),11,14,5,7,l,k));x+=a}return o}
-export const tram=(led='11')=>{const glass='#1b3557',body=C.yellow,shade='#e0ac18'
+export const tram=()=>{const glass='#1b3557',body=C.yellow,shade='#e0ac18'
 const door=x=>`<rect x="${x}" y="-45" width="24" height="38" rx="3" fill="${C.cream}"/><circle cx="${x+12}" cy="-31" r="4.500" fill="${C.coral}"/><path d="M${x+4}-7V-17q0-8 8-8t8 8V-7Z" fill="${C.coral}"/>${['dl','dr'].map((c,i)=>`<g class="${c}"><path d="M${x+i*12}-45h12v38h-12Z" fill="${shade}"/><rect x="${x+2+i*12}" y="-42" width="8" height="23" rx="1.500" fill="${glass}"/></g>`).join('')}`
 const wheel=x=>`<circle cx="${x}" cy="-4.500" r="5.500" fill="${C.ink}"/><circle cx="${x}" cy="-4.500" r="2" fill="#6d86a8"/>`
 return `<path d="M124-54l13-13h20" stroke="#6d86a8" stroke-width="2.500" fill="none" stroke-linejoin="round" stroke-linecap="round"/><rect x="104" y="-55" width="46" height="6" rx="2" fill="${shade}"/>
@@ -18,8 +18,9 @@ return `<path d="M124-54l13-13h20" stroke="#6d86a8" stroke-width="2.500" fill="n
 <path d="M4-17H250" stroke="${C.cream}" stroke-width="3"/>
 <path d="M85-51V-7M169-51V-7" stroke="${C.ink}" stroke-width="4"/>
 ${door(42)}${door(115)}${door(188)}
-<text x="229" y="-29" font-size="10" font-weight="800" text-anchor="middle" fill="${body}">${led}</text><circle cx="247" cy="-12" r="2.800" fill="#fff"/>`}
-export const bridge=(w,deck=0,span=150)=>{let d=`M0 0H${w}V16H0Z`,a='';for(let x=-20;x<w;x+=span)d+=`M${x} 14H${x+span}V80H${x+span-12}V70A${(span-24)/2} 48 0 0 0 ${x+12} 70V80H${x}Z`;return `<path d="${d}" fill="${C.near}"/>`}
+<circle cx="247" cy="-12" r="2.800" fill="#fff"/>`}
+// Stone bridge: deck, round arches and pier feet. Put the water behind it, starting 62 below the deck.
+export const bridge=(w,span=220)=>{let d=`M0 0H${w}V66H0Z`,feet='';for(let x=-span/2;x<w;x+=span){d+=`M${x+15} 66V62A${span/2-15} 42 0 0 1 ${x+span-15} 62V66Z`;feet+=r(x-21,61,42,10,'#46689b','rx="5"')}return `<path fill-rule="evenodd" d="${d}" fill="#34527f"/>${r(0,0,w,6,'#6f90bd')}${r(0,13,w,2,'#27426b')}${feet}`}
 export const stars=(n,w,h,seed=11)=>{let o='',k=seed;const q=()=>(k=(k*16807)%2147483647)/2147483647;for(let i=0;i<n;i++)o+=`<circle cx="${(q()*w).toFixed(0)}" cy="${(q()*h).toFixed(0)}" r="${(.7+q()*1.1).toFixed(1)}" fill="${C.cream}" opacity="${(.35+q()*.6).toFixed(2)}" ${i%4==0?`class="tw" style="animation-delay:-${(q()*4).toFixed(1)}s"`:''}/>`;return o}
 
 // One large prop for every stop on the ride.

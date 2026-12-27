@@ -1,47 +1,57 @@
-<a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/"><img src="assets/hero.svg" width="100%" alt="Afshin Zanganeh, software engineer in Dresden. A yellow tram crosses a bridge in front of the Dresden skyline at night."></a>
+<a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/"><img src="assets/hero.svg" width="100%" alt="Afshin Zanganeh, frontend and full-stack engineer in Dresden. A yellow tram crosses a stone bridge in front of the Dresden skyline at night."></a>
 
 <h2 align="center"><a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/">Drive the tram through my career</a></h2>
 
-# I build software people rely on and tools that make hard things easy to see
+# I build products people rely on, and I take responsibility for them
 
-**Frontend and full-stack engineer** with about five years of experience in React, TypeScript and Python, now going deep into **AI engineering**.
+**Frontend and full-stack engineer** with about five years of experience in **React, TypeScript and Python**, now going deep into **AI engineering**.
 
-- **Product at scale:** I was the **sole owner of Chat** at Divar, a classifieds platform with **50M+ users**, and I owned its design system.
-- **Open source and research:** my code ships in **INET 4.8.0**, and I co-wrote a **peer-reviewed workshop paper**.
-- **Leadership:** I lead an **IT team**, have set technical direction, written design documents and helped hire engineers.
+- **I own things end to end.** At Divar I was the **only owner of the chat system**: roadmap, features, performance, monitoring and on-call.
+- **I make careful technical decisions.** I wrote design documents, compared the options and set the direction for Chat and the design system.
+- **I help teams get better.** I lead an IT team, reviewed code across teams, ran accessibility workshops and helped hire engineers.
 
-**Building something interesting? [Say hello on LinkedIn](https://www.linkedin.com/in/afshin-zanganeh).**
+**Want to work together? [Message me on LinkedIn](https://www.linkedin.com/in/afshin-zanganeh).**
 
-<br>
+<p align="center">
+<img src="assets/fact-users.svg" width="419" alt="50M+ users on the platform where I was the only owner of the chat system.">
+<img src="assets/fact-players.svg" width="419" alt="3,000+ players in one live game. I built the whole frontend, from login to podium.">
+<img src="assets/fact-access.svg" width="419" alt="Screen off: blind users showed me what was broken. Then we fixed it.">
+<img src="assets/fact-first.svg" width="419" alt="1st in class: top of about 100 computer engineers after year three.">
+</p>
+
+# Problems I've solved
+
+| The problem | What I did | The result |
+|:--|:--|:--|
+| **Divar’s main flows weren’t accessible to blind users** | Started the accessibility work myself, interviewed blind users, fixed the main flows and tested them with real users. | Surveys showed that blind and low-vision users were **very satisfied**. |
+| **Divar lost its notification provider** | Built a new notification system from scratch. | Divar had **its own system**, without the old provider. |
+| **One broken network path can stop a stream** | Wrote the missing recovery algorithm of the IEEE 802.1CB standard for INET, an open-source network simulator. | Reviewed, merged and **released in INET 4.8.0**. |
+| **Balad’s pages loaded slowly** | Used server-side rendering with Next.js and monitored performance. | **Much better Core Web Vitals** for a product with 10M+ monthly users. |
+
+# Experience
 
 <img src="assets/career.svg" width="100%" alt="Career map with three lines. Product and teams: Ostadkar, Balad, Divar, NFDI4Earth, YETI. Research: Interactive Media Lab, TU Dresden. Study: BSc, then MSc at TU Dresden. Details are in the list below.">
 
-<details>
-<summary><b>What I did at every stop</b></summary>
-<br>
-
 **IT Team Lead, YETI Fellowship** · Oct 2026 – now<br>
-Leading a team of about five. We run the website, the applications portal and the infrastructure.
+Lead a team of about five. Introduced OKRs, launched the blog and applications portal, ran security reviews and fixed critical bugs.
 
 **Software Engineer, TU Dresden** · Aug 2026 – now<br>
-Simulating 5G and time-sensitive networks, then checking the results against real hardware.
+Simulate 5G and time-sensitive networks, then test the same scenarios on real hardware.
 
 **Full-Stack Developer, NFDI4Earth** · Aug 2025 – Jul 2026<br>
-A knowledge graph for Earth science. I worked on the FastAPI backend and the whole React frontend.
+Worked on the FastAPI backend and the whole React frontend of a knowledge graph with about 910,000 datasets. Added end-to-end tests to CI.
 
 **Frontend Developer, Interactive Media Lab Dresden** · Aug 2025 – Jul 2026<br>
-Tools for exploring very large graphs, and [a paper on visual decision support](https://ceur-ws.org/Vol-4230/dl-paper21.pdf) at DL 2026.
+Built tools for exploring very large graphs and co-wrote [a workshop paper](https://ceur-ws.org/Vol-4230/dl-paper21.pdf) on visual decision support.
 
 **Frontend Engineer, Divar** · Nov 2022 – Aug 2025<br>
-Sole owner of Chat, owner of the design system, on call when things broke. I also started the accessibility work and helped hire engineers.
+Owned Chat and the design system of a classifieds platform with 50M+ users. Built testing infrastructure and CI/CD pipelines with Docker and Kubernetes.
 
 **Frontend Developer, Balad** · Mar – Nov 2022<br>
-Maps and navigation for more than 10 million monthly users, with a strong focus on speed.
+Built maps and navigation features for 10M+ monthly users, and packaged a new design system.
 
 **Frontend Developer, Ostadkar** · Aug 2021 – Mar 2022<br>
-Customer and back-office apps for home services, and the design system they shared.
-
-</details>
+Built customer and back-office apps for home services, and maintained the design system they shared.
 
 # Projects you can open, run or even drive
 
@@ -56,59 +66,31 @@ Customer and back-office apps for home services, and the design system they shar
 
 **The first three are team efforts.** In Nemo Explain Visualizer I built the search, navigation, minimap, export and timing views. In INET I wrote the vector recovery for IEEE 802.1CB. [Try to break it yourself](https://afshin-zanganeh.github.io/Afshin-Zanganeh/simulator/).
 
-## More work I'm proud of
+## More projects
 
-Not everything I've built is public, so here is the rest of the story.
-
-| | What I did | Built with |
+| Project | What I did | Built with |
 |:--|:--|:--|
-| **Divar Chat** | Owned the whole system: roadmap, new features, performance, monitoring and on-call. | React, TypeScript, Sentry |
-| **Divar design system** | Accessible components, a dark theme and multi-language support for teams across the company. | React, headless UI |
-| **Web notifications at Divar** | Built the notification system from scratch when the previous provider was no longer available. | Web Push, PWA |
-| **Teamschaft** | Built the entire web app for managing sports clubs, from design system to deployment. | Next.js, React, Google Cloud |
-| **Gamein** | Built the whole frontend of a live multiplayer game with 3,000+ players. | React, WebSockets, SVG |
-| **Research data pipelines** | Built and tested pipelines that collect publications and enrich them from open APIs. | Python, SPARQL, OpenAlex |
+| **Teamschaft** | Built the entire web app for managing sports clubs, from design system to deployment. | Next.js, TypeScript, Tailwind CSS |
 | **AI for drug discovery** | Trained graph neural networks and designed a protein database with 200M+ entries. | PyTorch Geometric, SQL, Slurm |
+| **Research data pipelines** | Built and tested pipelines that collect publications and enrich them from open APIs. | Python, SPARQL, OpenAlex |
 | **3D people from depth cameras** | Segmented people in camera images and rebuilt them as 3D point clouds, in a team project. | C++, OpenCV |
-| **PMC-VIS** | Added a new layout for exploring very large decision graphs. | JavaScript, graph visualization |
-| **Word2Vec from scratch** | Implemented word embeddings without an ML framework, with semantic search on top. | Python, NumPy |
+| **[Word2Vec from scratch](https://github.com/Afshin-Zanganeh/word2vec-lab)** | Implemented word embeddings without an ML framework, with semantic search on top. | Python, NumPy |
 
 # Skills
 
 <img src="assets/skills.svg" width="100%" alt="Skills board with logos. The same skills are listed as text below.">
 
-**What I can bring to a team**
+- **Frontend:** TypeScript, React, Next.js, Redux, React Query, Tailwind CSS, D3.js, design systems, accessibility, Core Web Vitals
+- **Backend and data:** Python, FastAPI, Node.js, REST APIs, WebSockets, PostgreSQL, MongoDB, Redis, knowledge graphs
+- **AI engineering:** RAG, AI agents, context engineering, LangChain, LlamaIndex, vector databases, OpenAI and Gemini APIs, PyTorch
+- **Cloud and delivery:** Docker, Kubernetes, AWS, Nginx, Linux, GitLab CI, GitHub Actions
+- **Quality:** Playwright, Cypress, Jest, React Testing Library, Storybook, Sentry, code review
 
-- **Frontend architecture:** design systems, accessibility, Core Web Vitals, server-side rendering, real-time interfaces, testing strategy
-- **Full-stack development:** REST APIs, WebSockets, data modeling, message brokers, knowledge graphs
-- **AI engineering:** retrieval-augmented generation (RAG), AI agents, context engineering, vector databases, structured LLM outputs
-- **Delivery and reliability:** CI/CD, containers, monitoring, on-call, end-to-end testing
-- **Working with people:** technical leadership, design documents, code review, mentoring, hiring, OKRs
+# Education
 
-<details>
-<summary><b>All tools as text</b></summary>
-<br>
+- **MSc Computational Modeling and Simulation, TU Dresden** · 2024 – now · Visual computing track, SECAI scholarship
+- **BSc Computer Engineering** · 2019 – 2023 · ranked 1st of about 100 students after year three
+- **Recent courses:** Context Engineering, Agent Harness Engineering and Teamwork for AI-Assisted Software Development (DeepLearning.AI)
+- **Languages:** English (professional, IELTS 7.5), German (B1)
 
-- **Frontend:** TypeScript, JavaScript, React, Next.js, Redux, React Query, Zustand, Tailwind CSS, Material UI, D3.js, Vite, Webpack
-- **Backend and data:** Python, FastAPI, Node.js, PostgreSQL, MongoDB, Redis, SPARQL
-- **AI and machine learning:** LangChain, LlamaIndex, OpenAI and Gemini APIs, Hugging Face, PyTorch, scikit-learn, OpenCV, MLflow
-- **Cloud and delivery:** Docker, Kubernetes, AWS, Google Cloud Run, GitLab CI, GitHub Actions, Nginx
-- **Quality:** Playwright, Cypress, Jest, React Testing Library, Storybook, Sentry
-- **Also:** C++, Java, SQL, Linux, Figma
-
-</details>
-
-**Recent courses:** Context Engineering, Agent Harness Engineering and Teamwork for AI-Assisted Software Development (DeepLearning.AI), AWS Cloud Practitioner course (DataCamp)
-
-**Languages:** English (professional, IELTS 7.5), German (B1)
-
-# Four stories I love telling
-
-<p align="center">
-<img src="assets/fact-players.svg" width="419" alt="3,000+ players in one live game. I built the whole frontend, from login to podium.">
-<img src="assets/fact-access.svg" width="419" alt="Screen off: blind users showed me what was broken. Then we fixed it.">
-<img src="assets/fact-first.svg" width="419" alt="1st in class: top of about 100 computer engineers after year three.">
-<img src="assets/fact-push.svg" width="419" alt="Ding! Divar needed new notifications. I built the system from zero.">
-</p>
-
-<h3 align="center"><a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/">Ride the tram</a> · <a href="https://www.linkedin.com/in/afshin-zanganeh">Say hello on LinkedIn</a></h3>
+<h3 align="center"><a href="https://www.linkedin.com/in/afshin-zanganeh">Message me on LinkedIn</a> · <a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/">Ride the tram</a></h3>

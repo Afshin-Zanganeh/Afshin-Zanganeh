@@ -10,15 +10,15 @@ const svg=(n,w,h,title,css,body,rx=18)=>fs.writeFileSync(`${OUT}/${n}.svg`,`<svg
 const T=(x,y,s,t,f=C.ink,o='')=>`<text x="${x}" y="${y}" font-size="${s}" fill="${f}" ${o}>${esc(t)}</text>`
 const B=(x,y,s,t,f=C.ink,o='')=>T(x,y,s,t,f,`class="b" ${o}`)
 // ---------- hero
-{const W=880,H=440,D=356
-const shine=[[606,38,116],[606,50,80],[606,62,44],[96,50,60],[350,56,44]].map(([x,y,w],i)=>`<rect class="rf" style="animation-delay:-${i*.7}s" x="${x-w/2}" y="${D+y}" width="${w}" height="3" rx="1.500" fill="${i<3?C.yellow:C.cream}" opacity="${i<3?.7:.25}"/>`).join('')
-svg('hero',W,H,'Afshin Zanganeh, software engineer in Dresden. A yellow tram crosses a bridge in front of the Dresden skyline at night.',`.tw{animation:tw 4s ease-in-out infinite}@keyframes tw{50%{opacity:.15}}.rf{animation:rf 4s ease-in-out infinite}@keyframes rf{50%{transform:translateX(8px)}}.tr{transform:translateX(90px);animation:tr 16s -5.500s cubic-bezier(.35,.1,.65,.9) infinite}@keyframes tr{0%{transform:translateX(-380px)}100%{transform:translateX(920px)}}`,
-`<rect width="${W}" height="${H}" fill="${C.night}"/>${A.stars(26,W,210,29)}<circle cx="640" cy="168" r="128" fill="${C.yellow}"/>
-${g(0,D,1.1,A.houses(820,'#1a3860',null,9))}${g(640,D,1.3,A.frauenkirche(C.near,C.yellow))}${g(826,D,1.02,A.hofkirche(C.near,C.yellow))}
-<rect y="${D+10}" width="${W}" height="90" fill="${C.river}"/>${g(0,D,1,A.bridge(W,0,240))}${shine}
-<g class="tr">${g(0,D,1.32,A.tram('11'))}</g>
-${B(44,104,78,'Afshin',C.cream,'letter-spacing="-1.500"')}${B(44,174,78,'Zanganeh',C.cream,'letter-spacing="-1.500"')}
-${B(47,214,27,'Software engineer in Dresden',C.yellow)}`)}
+{const W=880,H=440,D=336
+const shine=[[640,78,150],[640,87,100],[640,96,56],[150,82,70],[372,92,54]].map(([x,y,w],i)=>`<rect class="rf" style="animation-delay:-${i*.7}s" x="${x-w/2}" y="${D+y}" width="${w}" height="3" rx="1.500" fill="${i<3?C.yellow:C.cream}" opacity="${i<3?.75:.25}"/>`).join('')
+svg('hero',W,H,'Afshin Zanganeh, frontend and full-stack engineer in Dresden. A yellow tram crosses a stone bridge in front of the Dresden skyline at night.',`.tw{animation:tw 4s ease-in-out infinite}@keyframes tw{50%{opacity:.15}}.rf{animation:rf 4s ease-in-out infinite}@keyframes rf{50%{transform:translateX(8px)}}.tr{transform:translateX(90px);animation:tr 16s -5.500s cubic-bezier(.35,.1,.65,.9) infinite}@keyframes tr{0%{transform:translateX(-380px)}100%{transform:translateX(920px)}}`,
+`<rect width="${W}" height="${H}" fill="${C.night}"/>${A.stars(26,W,200,29)}<circle cx="640" cy="152" r="126" fill="${C.yellow}"/>
+${g(0,D,1.1,A.houses(820,'#1a3860',null,9))}${g(640,D,1.27,A.frauenkirche(C.near,C.yellow))}${g(826,D,1,A.hofkirche(C.near,C.yellow))}
+<rect y="${D}" width="${W}" height="70" fill="#0d1f3b"/><rect y="${D+62}" width="${W}" height="50" fill="${C.river}"/>${shine}${g(0,D,1,A.bridge(W,220))}
+<g class="tr">${g(0,D,1.32,A.tram())}</g>
+${B(44,96,76,'Afshin',C.cream,'letter-spacing="-1.500"')}${B(44,164,76,'Zanganeh',C.cream,'letter-spacing="-1.500"')}
+${B(47,203,26,'Frontend and full-stack engineer',C.yellow)}`)}
 // ---------- career map
 {const W=880,H=520,L=11;const line=(d,c)=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${L}" stroke-linejoin="round" stroke-linecap="round"/>`
 const st=(x,y,big)=>`<circle cx="${x}" cy="${y}" r="${big?15:10}" fill="#fff" stroke="${C.ink}" stroke-width="${big?6:4.5}"/>`
@@ -53,7 +53,7 @@ card('sort','#1d3a66','Sorting, side by side','Three algorithms, the same number
 const rows=[[C.yellow,'Frontend','what I know best',[['typescript','TypeScript','#3178c6'],['react','React','#0b86a8'],['nextdotjs','Next.js','#111'],['redux','Redux','#764abc'],['tailwindcss','Tailwind','#0891b2'],['d3','D3.js','#e06a1b']]],
 [C.coral,'Backend','APIs and data',[['python','Python','#3776ab'],['fastapi','FastAPI','#04867a'],['nodedotjs','Node.js','#3c8a34'],['postgresql','PostgreSQL','#4169e1'],['mongodb','MongoDB','#2f8f3a'],['redis','Redis','#d9281a']]],
 [C.mint,'AI engineering','LLM apps and ML',[['langchain','LangChain','#1c3c3c'],['openai','OpenAI API','#111'],['googlegemini','Gemini API','#4a6fd8'],['huggingface','Hugging Face','#b27c00'],['pytorch','PyTorch','#de3a1f'],['opencv','OpenCV','#5c3ee8']]],
-[C.blue,'Cloud','build and deploy',[['docker','Docker','#1d78d6'],['kubernetes','Kubernetes','#326ce5'],['amazonwebservices','AWS','#c76a00'],['googlecloud','Google Cloud','#4285f4'],['gitlab','GitLab CI','#e24329'],['githubactions','Actions','#1f6fe0']]],
+[C.blue,'Cloud','build and deploy',[['docker','Docker','#1d78d6'],['kubernetes','Kubernetes','#326ce5'],['amazonwebservices','AWS','#c76a00'],['nginx','Nginx','#0a8f3c'],['gitlab','GitLab CI','#e24329'],['githubactions','Actions','#1f6fe0']]],
 [C.cream,'Quality','tested and watched',[['playwright','Playwright','#2c8a3c'],['cypress','Cypress','#1c6e6e'],['jest','Jest','#a63a1c'],['testinglibrary','Testing Lib','#d3302f'],['storybook','Storybook','#e0366f'],['sentry','Sentry','#362d59']]]]
 const H=24+rows.length*104+8
 let s='';rows.forEach(([c,t,sub,l],j)=>{const y=24+j*104;s+=`<rect x="24" y="${y}" width="832" height="92" rx="12" fill="#142a49"/><path d="M36 ${y}H34a10 10 0 0 0-10 10V${y+82}a10 10 0 0 0 10 10H36Z" fill="${c}"/>${B(56,y+44,25,t,c)}${T(56,y+67,16.500,sub,C.cream)}`+l.map(([i,name,col],k)=>`<g transform="translate(${222+k*105} ${y+10})"><rect x="26" width="46" height="46" rx="11" fill="#fff"/><path transform="translate(35 9) scale(1.170)" d="${ic(i)}" fill="${col}"/>${T(49,67,16,name,C.cream,'text-anchor="middle"')}</g>`).join('')})
@@ -63,4 +63,4 @@ const ticket=(n,c,big,l,art)=>svg(n,410,170,`${big}: ${l.join(' ')}`,'',`<path d
 ticket('fact-players',C.coral,'3,000+ players',['in one live game. I built the','whole frontend, login to podium.'],`<path d="M318 72Q322 58 338 58H364Q380 58 384 72L391 104Q393 118 381 118 374 118 366 106H336Q328 118 321 118 309 118 311 104Z" fill="${C.ink}"/><path d="M334 74v16M326 82h16" stroke="${C.coral}" stroke-width="5"/><circle cx="364" cy="77" r="4" fill="${C.yellow}"/><circle cx="373" cy="87" r="4" fill="${C.cream}"/>`)
 ticket('fact-access',C.yellow,'Screen off',['Blind users showed me what was','broken. Then we fixed it.'],`<g fill="none" stroke="${C.ink}" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M316 86Q351 52 386 86 351 120 316 86Z"/><circle cx="351" cy="86" r="9"/><path d="M322 120L380 52"/></g>`)
 ticket('fact-first',C.mint,'1st in class',['Top of about 100 computer','engineers after year three.'],`<path d="M326 56H376V74Q376 100 351 100T326 74ZM351 100V114M334 118H368" stroke="${C.ink}" stroke-width="6" fill="${C.cream}" stroke-linejoin="round" stroke-linecap="round"/><path d="M326 62H314Q314 82 330 84M376 62H388Q388 82 372 84" stroke="${C.ink}" stroke-width="5" fill="none"/>${B(351,86,24,'1',C.ink,'text-anchor="middle"')}`)
-ticket('fact-push',C.blue,'Ding!',['Divar needed new notifications.','I built the system from zero.'],`<path d="M322 106Q332 98 332 80 332 58 351 58T370 80Q370 98 380 106Z" fill="${C.cream}" stroke="${C.ink}" stroke-width="6" stroke-linejoin="round"/><path d="M343 114a8 8 0 0 0 16 0M351 58V50" stroke="${C.ink}" stroke-width="6" fill="none" stroke-linecap="round"/><circle cx="376" cy="60" r="10" fill="${C.coral}" stroke="${C.ink}" stroke-width="4"/>`)
+ticket('fact-users',C.blue,'50M+ users',['on the platform where I was the','only owner of the chat system.'],`<path d="M322 56H380a8 8 0 0 1 8 8V94a8 8 0 0 1-8 8H350L334 116V102H322a8 8 0 0 1-8-8V64a8 8 0 0 1 8-8Z" fill="${C.cream}" stroke="${C.ink}" stroke-width="6" stroke-linejoin="round"/><circle cx="334" cy="79" r="4.500" fill="${C.ink}"/><circle cx="351" cy="79" r="4.500" fill="${C.ink}"/><circle cx="368" cy="79" r="4.500" fill="${C.ink}"/>`)
