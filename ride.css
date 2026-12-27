@@ -8,7 +8,7 @@ body{font:600 19px/1.35 Barlow,"Arial Narrow",Arial,sans-serif;color:var(--ink);
 #scene:active{cursor:grabbing}
 #scene text{font-family:Barlow,"Arial Narrow",sans-serif;font-weight:800}
 .dl,.dr{transition:transform .45s ease-in-out}
-.open .dl{transform:translateX(-9px)}.open .dr{transform:translateX(9px)}
+.open .dl{transform:translateX(-10px)}.open .dr{transform:translateX(10px)}
 .tw{animation:tw 4s infinite}@keyframes tw{50%{opacity:.15}}
 .waves{animation:wv 1.6s infinite}@keyframes wv{0%{opacity:.1}50%{opacity:1}}
 main{position:fixed;inset:0;pointer-events:none;padding:var(--pad)}
@@ -20,7 +20,7 @@ article p{margin:0 0 8px}article p:last-child{margin:0}
 .stats{display:flex;gap:26px;margin:14px 0 0;padding:12px 0 0;border-top:3px dotted var(--ink)}
 .stats div{display:flex;flex-direction:column-reverse}
 .stats dt{font-size:16px;line-height:1.2}.stats dd{margin:0;font:800 34px/1.05 Barlow,"Arial Narrow",sans-serif}
-article .links{margin-top:12px}
+article p.links{margin-top:14px}
 article a{display:inline-block;background:var(--ink);color:var(--cream);text-decoration:none;font-weight:800;border-radius:10px;padding:8px 14px;margin:0 8px 0 0}
 article a:hover{background:#24416b}
 #board{position:absolute;top:var(--pad);right:var(--pad);width:min(330px,30vw);color:var(--cream);background:#0b1626d9;border-radius:18px;padding:14px 18px 16px}

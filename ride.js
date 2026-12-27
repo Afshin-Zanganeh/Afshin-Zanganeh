@@ -34,6 +34,10 @@ const stops = [
   { name: "YETI Fellowship", when: "Oct 2026 – now · IT Team Lead", color: C.mint, prop: "yeti",
     text: "I lead the IT team and look after the website, the applications portal and the infrastructure.",
     stats: [["About 5", "people in the team"]], skills: ["Team leadership", "OKRs", "Web security"] },
+  { name: "AI engineering", when: "2026 – now · What I’m going deeper into", color: C.mint, prop: "chip",
+    text: "Apps built on language models: retrieval, agents, and the context that makes them reliable.",
+    stats: [["3", "DeepLearning.AI courses completed"]], skills: ["RAG", "AI agents", "LangChain", "Vector databases", "LLM APIs"],
+    links: [["See SceneSage", "https://github.com/Afshin-Zanganeh/SceneSage"]] },
   { name: "Say hello!", when: "End of the line, for now", color: C.yellow, prop: "letter",
     text: "You made it to sunrise. Thanks for driving! I’d love to hear what you’re building.",
     links: [["LinkedIn", "https://www.linkedin.com/in/afshin-zanganeh"], ["GitHub", "https://github.com/Afshin-Zanganeh"]] },
@@ -43,19 +47,17 @@ const GAP = 1000, DECK = 540, STOP_X = 640, END = (stops.length - 1) * GAP;
 const FAR = 1500, NEAR = 1900, TOP_SPEED = 900;
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-const landmarks = (x) => g(x, DECK, 1, g(60, 0, 1.35, A.castle("#0f2443", "#d9a93a")) + g(270, 0, 0.8, A.houses(300, C.near, "#d9a93a", 21)) + g(690, 0, 1.5, A.opera("#0f2443", "#d9a93a")) + g(1010, 0, 1.75, A.frauenkirche(C.near, C.yellow)) + g(1400, 0, 1.6, A.hofkirche(C.near, C.yellow)) + g(1470, 0, 0.8, A.houses(480, C.near, "#d9a93a", 77)));
+const landmarks = (x) => g(x, DECK, 1, g(300, 0, 1.25, A.castle(C.near, C.yellow)) + g(1010, 0, 1.8, A.frauenkirche(C.near, C.yellow)) + g(1560, 0, 1.5, A.hofkirche(C.near, C.yellow)));
 const sign = (s, i) => {
   const w = Math.max(120, s.name.length * 13.5 + 40);
   return g(i * GAP + STOP_X + 40, DECK, 1, `<path d="M0 0V-128" stroke="#8b9bb3" stroke-width="6"/><rect x="${-w / 2}" y="-174" width="${w}" height="48" rx="9" fill="${s.color}" stroke="${C.ink}" stroke-width="4"/><text y="-142" font-size="25" text-anchor="middle" fill="${C.ink}">${s.name}</text>`) + g(i * GAP + STOP_X + 260, DECK, 1.15, A.props[s.prop]);
 };
-const poles = () => { let o = ""; for (let x = -300; x < END + 1500; x += 450) o += `<path d="M${x} ${DECK}V${DECK - 122}M${x} ${DECK - 114}h34" stroke="#3b5f8c" stroke-width="5" fill="none"/>`; return o; };
-
-$("scene").innerHTML = `<rect id="sky" x="-1200" width="3600" height="700"/><g id="stars">${A.stars(110, 1200, 400)}</g>
+$("scene").innerHTML = `<rect id="sky" x="-1200" width="3600" height="700"/><g id="stars">${A.stars(45, 1200, 380, 29)}</g>
 <circle id="disc" cx="860" r="150"/>
-<g id="far">${[-1, 0, 1, 2].map((i) => g(i * FAR, DECK, 1.3, A.houses(FAR / 1.3, C.far, "#3d6697", 9))).join("")}</g>
+<g id="far">${[-1, 0, 1, 2].map((i) => g(i * FAR, DECK, 1.3, A.houses(FAR / 1.3, "#1a3860", null, 9))).join("")}</g>
 <g id="near">${[-1, 0, 1, 2].map((i) => landmarks(i * NEAR - 150)).join("")}</g>
 <rect id="river" x="-1200" y="${DECK + 14}" width="3600" height="160"/>
-<g id="track">${g(-1500, DECK, 1, A.bridge(END + 4200))}<path d="M-1500 ${DECK - 104}H${END + 2700}" stroke="#54759f" stroke-width="2"/>${poles()}${stops.map(sign).join("")}</g>
+<g id="track">${g(-1500, DECK, 1, A.bridge(END + 4200, 0, 260))}${stops.map(sign).join("")}</g>
 <g id="tram" style="cursor:pointer">${A.tram("11")}</g>`;
 
 // ---- Sky: the ride starts at night and ends at sunrise.
