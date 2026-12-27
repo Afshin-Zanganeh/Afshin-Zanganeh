@@ -12,13 +12,20 @@
 <svg id="scene" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
 <main>
   <article id="card" aria-live="polite"></article>
+  <section id="board" aria-label="Skills on board">
+    <h2><span id="count">0</span> skills on board</h2>
+    <ul id="skills"></ul>
+  </section>
   <nav aria-label="Drive the tram">
-    <button id="back">← Back</button>
-    <button id="next" class="go">Next stop →</button>
-    <button id="bell" aria-label="Ring the bell">Ding!</button>
     <ol id="dots" aria-label="Stops"></ol>
+    <div class="controls">
+      <button id="back" aria-label="Previous stop">←</button>
+      <button id="next" class="go">Next stop →</button>
+      <button id="bell">Ding!</button>
+      <p id="speed"><b>0</b> km/h</p>
+      <p id="hint">Hold the → key to drive, or drag the scene</p>
+    </div>
   </nav>
-  <p id="hint">Scroll, drag or use the arrow keys to drive</p>
 </main>
 <script type="module" src="ride.js"></script>
 <noscript>This page needs JavaScript. You can read the same information on <a href="https://github.com/Afshin-Zanganeh">my GitHub profile</a>.</noscript>
