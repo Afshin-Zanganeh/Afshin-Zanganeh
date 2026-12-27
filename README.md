@@ -1,12 +1,14 @@
 <a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/"><img src="assets/hero.svg" width="100%" alt="Afshin Zanganeh, software engineer in Dresden. A yellow tram crosses a bridge in front of the Dresden skyline at night."></a>
 
-<h2 align="center"><a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/">🚋 Drive the tram through my career</a></h2>
+<h2 align="center"><a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/">Drive the tram through my career</a></h2>
 
 # I build software people rely on and tools that make hard things easy to see
 
-- **Product:** I was the **sole owner of Chat** at Divar, a classifieds platform with **millions of daily visits**, and I owned its design system.
-- **Research:** I build **graph visualizations** and **network simulations** at TU Dresden, and my code ships in **INET 4.8.0**.
-- **Right now:** I lead an **IT team**, study for an **MSc focused on visual computing** and go deeper into **AI engineering**.
+**Frontend and full-stack engineer** with about five years of experience in React, TypeScript and Python, now going deep into **AI engineering**.
+
+- **Product at scale:** I was the **sole owner of Chat** at Divar, a classifieds platform with **50M+ users**, and I owned its design system.
+- **Open source and research:** my code ships in **INET 4.8.0**, and I co-wrote a **peer-reviewed workshop paper**.
+- **Leadership:** I lead an **IT team**, have set technical direction, written design documents and helped hire engineers.
 
 **Building something interesting? [Say hello on LinkedIn](https://www.linkedin.com/in/afshin-zanganeh).**
 
@@ -54,20 +56,51 @@ Customer and back-office apps for home services, and the design system they shar
 
 **The first three are team efforts.** In Nemo Explain Visualizer I built the search, navigation, minimap, export and timing views. In INET I wrote the vector recovery for IEEE 802.1CB. [Try to break it yourself](https://afshin-zanganeh.github.io/Afshin-Zanganeh/simulator/).
 
-# The tools I reach for
+## More work I'm proud of
 
-<img src="assets/tools.svg" width="100%" alt="Departure board of tools, also listed as text below.">
+Not everything I've built is public, so here is the rest of the story.
+
+| | What I did | Built with |
+|:--|:--|:--|
+| **Divar Chat** | Owned the whole system: roadmap, new features, performance, monitoring and on-call. | React, TypeScript, Sentry |
+| **Divar design system** | Accessible components, a dark theme and multi-language support for teams across the company. | React, headless UI |
+| **Web notifications at Divar** | Built the notification system from scratch when the previous provider was no longer available. | Web Push, PWA |
+| **Teamschaft** | Built the entire web app for managing sports clubs, from design system to deployment. | Next.js, React, Google Cloud |
+| **Gamein** | Built the whole frontend of a live multiplayer game with 3,000+ players. | React, WebSockets, SVG |
+| **Research data pipelines** | Built and tested pipelines that collect publications and enrich them from open APIs. | Python, SPARQL, OpenAlex |
+| **AI for drug discovery** | Trained graph neural networks and designed a protein database with 200M+ entries. | PyTorch Geometric, SQL, Slurm |
+| **3D people from depth cameras** | Segmented people in camera images and rebuilt them as 3D point clouds, in a team project. | C++, OpenCV |
+| **PMC-VIS** | Added a new layout for exploring very large decision graphs. | JavaScript, graph visualization |
+| **Word2Vec from scratch** | Implemented word embeddings without an ML framework, with semantic search on top. | Python, NumPy |
+
+# Skills
+
+<img src="assets/skills.svg" width="100%" alt="Skills board with logos. The same skills are listed as text below.">
+
+**What I can bring to a team**
+
+- **Frontend architecture:** design systems, accessibility, Core Web Vitals, server-side rendering, real-time interfaces, testing strategy
+- **Full-stack development:** REST APIs, WebSockets, data modeling, message brokers, knowledge graphs
+- **AI engineering:** retrieval-augmented generation (RAG), AI agents, context engineering, vector databases, structured LLM outputs
+- **Delivery and reliability:** CI/CD, containers, monitoring, on-call, end-to-end testing
+- **Working with people:** technical leadership, design documents, code review, mentoring, hiring, OKRs
 
 <details>
-<summary><b>The same list as text</b></summary>
+<summary><b>All tools as text</b></summary>
 <br>
 
-- **Interfaces:** TypeScript, React, Next.js, D3.js, Storybook
-- **APIs and data:** Python, FastAPI, Redis, PostgreSQL, Node.js
-- **AI and vision:** PyTorch, Hugging Face, OpenCV, scikit-learn, NumPy
-- **Shipping:** Docker, Kubernetes, GitLab CI, GitHub Actions, Jest
+- **Frontend:** TypeScript, JavaScript, React, Next.js, Redux, React Query, Zustand, Tailwind CSS, Material UI, D3.js, Vite, Webpack
+- **Backend and data:** Python, FastAPI, Node.js, PostgreSQL, MongoDB, Redis, SPARQL
+- **AI and machine learning:** LangChain, LlamaIndex, OpenAI and Gemini APIs, Hugging Face, PyTorch, scikit-learn, OpenCV, MLflow
+- **Cloud and delivery:** Docker, Kubernetes, AWS, Google Cloud Run, GitLab CI, GitHub Actions, Nginx
+- **Quality:** Playwright, Cypress, Jest, React Testing Library, Storybook, Sentry
+- **Also:** C++, Java, SQL, Linux, Figma
 
 </details>
+
+**Recent courses:** Context Engineering, Agent Harness Engineering and Teamwork for AI-Assisted Software Development (DeepLearning.AI), AWS Cloud Practitioner course (DataCamp)
+
+**Languages:** English (professional, IELTS 7.5), German (B1)
 
 # Four stories I love telling
 
