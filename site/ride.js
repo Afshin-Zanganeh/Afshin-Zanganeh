@@ -5,7 +5,7 @@ const $ = (id) => document.getElementById(id);
 const stops = [
   { name: "Computer engineering", when: "2019 – 2023 · BSc", color: C.blue, prop: "ticket",
     text: "The first stop: algorithms, software engineering, and teaching other students as an assistant.",
-    stats: [["1st", "of about 100 after year three"], ["11", "teaching assistant roles"]], skills: ["Algorithms", "Databases", "Teaching"] },
+    stats: [["1st", "of about 100 after year three"], ["11", "teaching assistant roles"]], skillsTitle: "Skills I learned in my BSc", skills: ["Algorithms", "Databases", "Teaching"] },
   { name: "Ostadkar", when: "Aug 2021 – Mar 2022 · Frontend Developer", color: C.yellow, prop: "house",
     text: "My first engineering job: apps for booking home services, for customers and for the back office.",
     stats: [["7 months", "in an agile team"], ["1", "shared design system"]], skills: ["React", "TypeScript", "Redux", "Storybook", "Jest"] },
@@ -20,24 +20,24 @@ const stops = [
     stats: [["50M+", "users overall"], ["Sole owner", "of the Chat system"]], skills: ["Accessibility", "Design systems", "PWA", "Kubernetes", "On-call"] },
   { name: "TU Dresden", when: "Oct 2024 – now · MSc student", color: C.blue, prop: "cap",
     text: "Computational Modeling and Simulation, with a focus on visual computing.",
-    stats: [["1.0", "in Visual Computing Basics, the best grade"], ["SECAI", "scholarship"]], skills: ["C++", "OpenCV", "PyTorch", "D3.js"] },
+    stats: [["1.0", "in Visual Computing Basics, the best grade"], ["SECAI", "scholarship"]], skillsTitle: "Skills I learned at TU Dresden", skills: ["C++", "OpenCV", "PyTorch", "D3.js"] },
   { name: "NFDI4Earth", when: "Aug 2025 – Jul 2026 · Full-Stack Developer", color: C.yellow, prop: "globe",
     text: "A search platform and knowledge graph for Earth science. I worked on the backend and the whole frontend.",
     stats: [["910k", "datasets on the platform"]], skills: ["Python", "FastAPI", "Redis", "SPARQL", "Playwright"] },
   { name: "Interactive Media Lab", when: "Aug 2025 – Jul 2026 · Frontend Developer", color: C.coral, prop: "graph",
     text: "Tools that let researchers see and explore very large graphs.",
-    stats: [["2", "research tools improved"], ["1", "co-written paper"]], skills: ["Graph visualization", "Research"],
+    stats: [["2", "research tools improved"], ["1", "co-written paper"]], skillsTitle: "Skills I used at the lab", skills: ["Graph visualization", "Research"],
     links: [["See the visualizer", "https://github.com/imldresden/nev"], ["Read the paper", "https://ceur-ws.org/Vol-4230/dl-paper21.pdf"]] },
   { name: "Network simulation", when: "Aug 2026 – now · Software Engineer, TU Dresden", color: C.coral, prop: "mast",
     text: "5G and time-sensitive networks. My code keeps a stream alive when a network path fails.",
-    stats: [["INET 4.8.0", "ships my code"]], skills: ["OMNeT++", "5G and TSN", "Open source"],
+    stats: [["INET 4.8.0", "ships my code"]], skillsTitle: "Skills I use for this work", skills: ["OMNeT++", "5G and TSN", "Open source"],
     links: [["Break a network", "simulator/"], ["See the code", "https://github.com/inet-framework/inet/pull/1426"]] },
   { name: "YETI Fellowship", when: "Oct 2026 – now · IT Team Lead", color: C.mint, prop: "yeti",
     text: "I lead the IT team and look after the website, the applications portal and the infrastructure.",
-    stats: [["About 5", "people in the team"]], skills: ["Team leadership", "OKRs", "Web security"] },
+    stats: [["About 5", "people in the team"]], skillsTitle: "Skills I use at YETI", skills: ["Team leadership", "OKRs", "Web security"] },
   { name: "AI engineering", when: "2026 – now · What I’m going deeper into", color: C.mint, prop: "chip",
     text: "Apps built on language models, with retrieval, agents and well-chosen context.",
-    stats: [["3", "DeepLearning.AI courses completed"]], skills: ["RAG", "AI agents", "LangChain", "Vector databases", "LLM APIs"],
+    stats: [["3", "DeepLearning.AI courses completed"]], skillsTitle: "Skills I’m building now", skills: ["RAG", "AI agents", "LangChain", "Vector databases", "LLM APIs"],
     links: [["See SceneSage", "https://github.com/Afshin-Zanganeh/SceneSage"]] },
   { name: "Say hello!", when: "End of the line, for now", color: C.yellow, prop: "letter",
     text: "You made it to sunrise. Thanks for driving! I’d love to hear what you’re building.",
@@ -85,18 +85,16 @@ function drawSky(p) {
   $("disc").setAttribute("fill", rising ? "#fff0a8" : C.yellow);
 }
 
-// ---- Stop card and passengers
+// ---- Stop card and the skills that belong to it
 let shown = -1;
-const aboard = new Set();
-function board(i) {
-  for (const s of stops.slice(0, i + 1)) for (const skill of s.skills ?? []) aboard.add(skill);
-  $("count").textContent = aboard.size;
-  // The panel lists who gets on here; the count keeps everyone picked up so far.
-  $("skills").replaceChildren(...(stops[i].skills ?? []).map((skill, n) => {
+function showSkills({ name, color, skills, skillsTitle }) {
+  $("board").hidden = !skills;
+  if (!skills) return;
+  $("board").style.setProperty("--line", color);
+  $("board-title").textContent = skillsTitle ?? `Skills I used at ${name}`;
+  $("skills").replaceChildren(...skills.map((skill) => {
     const li = document.createElement("li");
     li.textContent = skill;
-    li.style.setProperty("--c", stops[i].color);
-    if (!calm) li.animate([{ transform: "translate(-160px,220px) scale(.4)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 650, delay: 80 * n, fill: "backwards", easing: "cubic-bezier(.2,.8,.2,1)" });
     return li;
   }));
 }
@@ -107,9 +105,9 @@ function show(i) {
   card.innerHTML = `<p class="who">Afshin Zanganeh, software engineer</p><p class="when">${s.when}</p><h1>${s.name}</h1><p>${s.text}</p>` +
     (s.stats ? `<dl class="stats">${s.stats.map(([n, l]) => `<div><dt>${l}</dt><dd>${n}</dd></div>`).join("")}</dl>` : "") +
     (s.links ? `<p class="links">${s.links.map(([t, u]) => `<a href="${u}">${t}</a>`).join("")}</p>` : "");
-  if (!calm) card.animate([{ transform: "translateY(14px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260, easing: "ease-out" });
+  if (!calm) for (const el of [card, $("board")]) el.animate([{ transform: "translateY(14px)", opacity: 0 }, { transform: "none", opacity: 1 }], { duration: 260, easing: "ease-out" });
   [...$("dots").children].forEach((li, k) => li.firstChild.setAttribute("aria-current", k === i));
-  board(i);
+  showSkills(s);
 }
 
 // ---- Driving
