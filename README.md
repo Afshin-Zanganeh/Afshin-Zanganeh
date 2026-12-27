@@ -33,7 +33,7 @@
 <img src="assets/career.svg" width="100%" alt="Career map with three lines. Product and teams: Ostadkar, Balad, Divar, NFDI4Earth, YETI. Research: Interactive Media Lab, TU Dresden. Study: BSc, then MSc at TU Dresden. Details are in the list below.">
 
 **IT Team Lead, YETI Fellowship** · Oct 2026 – now<br>
-Lead a team of about five. Introduced OKRs, launched the blog and applications portal, ran security reviews and fixed critical bugs.
+Lead a team of five. Introduced OKRs, launched the blog and applications portal, ran security reviews and fixed critical bugs.
 
 **Software Engineer, TU Dresden** · Aug 2026 – now<br>
 Simulate 5G and time-sensitive networks, then test the same scenarios on real hardware.
