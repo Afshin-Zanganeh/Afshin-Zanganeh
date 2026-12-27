@@ -2,79 +2,79 @@
 
 <h2 align="center"><a href="https://afshin-zanganeh.github.io/Afshin-Zanganeh/">Drive the tram through my career</a></h2>
 
-# I build products people rely on, and I take responsibility for them
+# I build web products that people rely on every day
 
-**Frontend and full-stack engineer** with about five years of experience in **React, TypeScript and Python**, now going deep into **AI engineering**.
+I’m a **frontend and full-stack engineer** with about five years of experience in **React, TypeScript and Python**. I’m now adding **AI engineering** to that.
 
-- **I own things end to end.** At Divar I was the **only owner of the chat system**: roadmap, features, performance, monitoring and on-call.
-- **I make careful technical decisions.** I wrote design documents, compared the options and set the direction for Chat and the design system.
-- **I help teams get better.** I lead an IT team, reviewed code across teams, ran accessibility workshops and helped hire engineers.
+- **I take ownership.** I was the **main owner of Divar’s chat platform**, from planning and new features to performance, monitoring and on-call.
+- **I think before I build.** I wrote design documents, compared the options and set the technical direction for the chat platform and the design system.
+- **I help teams do better work.** I lead an IT team of five. At Divar I reviewed code across teams, ran accessibility workshops and helped hire engineers.
 
-**Want to work together? [Message me on LinkedIn](https://www.linkedin.com/in/afshin-zanganeh).**
+**Looking for someone like this? [Message me on LinkedIn](https://www.linkedin.com/in/afshin-zanganeh).**
 
 <p align="center">
-<img src="assets/fact-users.svg" width="419" alt="50M+ users on the platform where I was the only owner of the chat system.">
-<img src="assets/fact-players.svg" width="419" alt="3,000+ players in one live game. I built the whole frontend, from login to podium.">
-<img src="assets/fact-access.svg" width="419" alt="Screen off: blind users showed me what was broken. Then we fixed it.">
-<img src="assets/fact-first.svg" width="419" alt="1st in class: top of about 100 computer engineers after year three.">
+<img src="assets/fact-users.svg" width="419" alt="50M+ users: they use Divar, and I was the main owner of its chat platform.">
+<img src="assets/fact-players.svg" width="419" alt="3,000+ players competed live in Gamein. I built the entire frontend of the game.">
+<img src="assets/fact-access.svg" width="419" alt="Access for all: I started Divar's accessibility work and tested with blind users.">
+<img src="assets/fact-first.svg" width="419" alt="1st in class: ranked first of about 100 students after three years of my BSc.">
 </p>
 
-# Problems I've solved
+# Problems I’ve solved
 
 | The problem | What I did | The result |
 |:--|:--|:--|
-| **Divar’s main flows weren’t accessible to blind users** | Started the accessibility work myself, interviewed blind users, fixed the main flows and tested them with real users. | Surveys showed that blind and low-vision users were **very satisfied**. |
-| **Divar lost its notification provider** | Built a new notification system from scratch. | Divar had **its own system**, without the old provider. |
-| **One broken network path can stop a stream** | Wrote the missing recovery algorithm of the IEEE 802.1CB standard for INET, an open-source network simulator. | Reviewed, merged and **released in INET 4.8.0**. |
-| **Balad’s pages loaded slowly** | Used server-side rendering with Next.js and monitored performance. | **Much better Core Web Vitals** for a product with 10M+ monthly users. |
+| **Divar’s main flows weren’t fully accessible to blind people** | Started the accessibility work on my own initiative. I interviewed blind users, made the main flows accessible and tested with screen readers. | In surveys, blind and low-vision users said they were **very satisfied**. |
+| **Divar lost its notification service** | Built a replacement from scratch, so Divar no longer depended on an outside provider. | Divar got **its own notification system**. |
+| **When a network connection fails, data can get lost** | Added a recovery method from the IEEE 802.1CB standard to INET, an open-source network simulator. | Reviewed, accepted and **released in INET 4.8.0**. |
+| **Balad’s pages loaded slowly** | Used server-side rendering with Next.js and tracked performance over time. | **Clearly better Core Web Vitals** in a product with 10M+ monthly users. |
 
 # Experience
 
 <img src="assets/career.svg" width="100%" alt="Career map with three lines. Product and teams: Ostadkar, Balad, Divar, NFDI4Earth, YETI. Research: Interactive Media Lab, TU Dresden. Study: BSc, then MSc at TU Dresden. Details are in the list below.">
 
 **IT Team Lead, YETI Fellowship** · Oct 2026 – now<br>
-Lead a team of five. Introduced OKRs, launched the blog and applications portal, ran security reviews and fixed critical bugs.
+I lead a team of five. I introduced OKRs, launched the blog and applications portal, and made the website more secure.
 
 **Software Engineer, TU Dresden** · Aug 2026 – now<br>
-Simulate 5G and time-sensitive networks, then test the same scenarios on real hardware.
+I simulate 5G and industrial networks, then run the same tests on real hardware to compare the results.
 
 **Full-Stack Developer, NFDI4Earth** · Aug 2025 – Jul 2026<br>
-Worked on the FastAPI backend and the whole React frontend of a knowledge graph with about 910,000 datasets. Added end-to-end tests to CI.
+I built features for a search platform with about 910,000 Earth science datasets, using FastAPI and React. I also added automated end-to-end tests.
 
 **Frontend Developer, Interactive Media Lab Dresden** · Aug 2025 – Jul 2026<br>
-Built tools for exploring very large graphs and co-wrote [a workshop paper](https://ceur-ws.org/Vol-4230/dl-paper21.pdf) on visual decision support.
+I built tools that help researchers explore very large graphs, and co-wrote [a workshop paper](https://ceur-ws.org/Vol-4230/dl-paper21.pdf) about one of them.
 
 **Frontend Engineer, Divar** · Nov 2022 – Aug 2025<br>
-Owned Chat and the design system of a classifieds platform with 50M+ users. Built testing infrastructure and CI/CD pipelines with Docker and Kubernetes.
+I was the main owner of the chat platform and owned the design system. I also built testing tools and automated deployments with Docker and Kubernetes.
 
 **Frontend Developer, Balad** · Mar – Nov 2022<br>
-Built maps and navigation features for 10M+ monthly users, and packaged a new design system.
+I built features for a maps and navigation app with 10M+ monthly users, made pages load faster and created a design system.
 
 **Frontend Developer, Ostadkar** · Aug 2021 – Mar 2022<br>
-Built customer and back-office apps for home services, and maintained the design system they shared.
+I built apps for booking home services, for customers and for the office team, and maintained the design system behind both.
 
-# Projects you can open, run or even drive
+# Projects you can try or explore
 
 <p align="center">
-<a href="https://github.com/imldresden/nev"><img src="assets/nev.svg" width="419" alt="Nemo Explain Visualizer: ask a rule engine why and explore its answer, step by step. TypeScript."></a>
-<a href="https://github.com/inet-framework/inet/pull/1426"><img src="assets/inet.svg" width="419" alt="INET 4.8.0: a network path dies, the stream doesn't. My code ships in this release. C++."></a>
-<a href="https://github.com/Afshin-Zanganeh/downstream-studio"><img src="assets/downstream.svg" width="419" alt="Downstream Studio: tests what an AI really knows about proteins. PyTorch and React."></a>
-<a href="https://github.com/Afshin-Zanganeh/SceneSage"><img src="assets/scenesage.svg" width="419" alt="SceneSage: give it subtitles, get every scene's plot, characters and mood. Python and LLMs."></a>
-<a href="https://github.com/Afshin-Zanganeh/remotely-controlled-car"><img src="assets/car.svg" width="419" alt="A real car, from a browser: open a web page, grab the wheel, and a physical car starts moving. JavaScript and MQTT."></a>
-<a href="https://afshin-zanganeh.github.io/d3-sort-visualizer/"><img src="assets/sort.svg" width="419" alt="Sorting, side by side: three algorithms, the same numbers, one race. Live demo, D3.js."></a>
+<a href="https://github.com/imldresden/nev"><img src="assets/nev.svg" width="419" alt="Nemo Explain Visualizer: shows how a rule engine reached its answer, one step at a time. TypeScript."></a>
+<a href="https://github.com/inet-framework/inet/pull/1426"><img src="assets/inet.svg" width="419" alt="INET 4.8.0: when a network path fails, data still arrives. My code is in this release. C++."></a>
+<a href="https://github.com/Afshin-Zanganeh/downstream-studio"><img src="assets/downstream.svg" width="419" alt="Downstream Studio: tests what AI models have really learned about proteins. PyTorch and React."></a>
+<a href="https://github.com/Afshin-Zanganeh/SceneSage"><img src="assets/scenesage.svg" width="419" alt="SceneSage: turns film subtitles into a summary, characters and mood for every scene. Python and LLMs."></a>
+<a href="https://github.com/Afshin-Zanganeh/remotely-controlled-car"><img src="assets/car.svg" width="419" alt="A real car, from a browser: steer a physical car from your phone or laptop. JavaScript and MQTT."></a>
+<a href="https://afshin-zanganeh.github.io/d3-sort-visualizer/"><img src="assets/sort.svg" width="419" alt="Sorting, side by side: watch three sorting algorithms work on the same numbers. Live demo, D3.js."></a>
 </p>
 
-**The first three are team efforts.** In Nemo Explain Visualizer I built the search, navigation, minimap, export and timing views. In INET I wrote the vector recovery for IEEE 802.1CB. [Try to break it yourself](https://afshin-zanganeh.github.io/Afshin-Zanganeh/simulator/).
+**The first three are team projects.** In Nemo Explain Visualizer I built the search, navigation, minimap, export and timing views. In INET I wrote the recovery feature, and you can [break a network yourself to see it work](https://afshin-zanganeh.github.io/Afshin-Zanganeh/simulator/).
 
 ## More projects
 
 | Project | What I did | Built with |
 |:--|:--|:--|
-| **Teamschaft** | Built the entire web app for managing sports clubs, from design system to deployment. | Next.js, TypeScript, Tailwind CSS |
-| **AI for drug discovery** | Trained graph neural networks and designed a protein database with 200M+ entries. | PyTorch Geometric, SQL, Slurm |
-| **Research data pipelines** | Built and tested pipelines that collect publications and enrich them from open APIs. | Python, SPARQL, OpenAlex |
-| **3D people from depth cameras** | Segmented people in camera images and rebuilt them as 3D point clouds, in a team project. | C++, OpenCV |
-| **[Word2Vec from scratch](https://github.com/Afshin-Zanganeh/word2vec-lab)** | Implemented word embeddings without an ML framework, with semantic search on top. | Python, NumPy |
+| **Teamschaft** | Built the entire web app for managing sports clubs, from the design system to deployment. | Next.js, TypeScript, Tailwind CSS |
+| **AI for drug discovery** | Trained neural networks on protein data and designed a database with 200M+ entries. | PyTorch Geometric, SQL, Slurm |
+| **Research data pipelines** | Built and tested tools that collect research papers and add missing details from open sources. | Python, SPARQL, OpenAlex |
+| **3D people from depth cameras** | Worked in a team to turn camera images of people into 3D point clouds. | C++, OpenCV |
+| **[Word2Vec from scratch](https://github.com/Afshin-Zanganeh/word2vec-lab)** | Taught a model the meaning of words without using an ML framework, then built a search on top. | Python, NumPy |
 
 # Skills
 
