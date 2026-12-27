@@ -5,39 +5,39 @@ const $ = (id) => document.getElementById(id);
 const stops = [
   { name: "Computer engineering", when: "2019 – 2023 · BSc", color: C.blue, prop: "ticket",
     text: "The first stop: algorithms, software engineering, and teaching other students as an assistant.",
-    stats: [["1st", "of about 100 after year three"], ["11", "teaching assistant roles"]], skillsTitle: "Skills I learned in my BSc", skills: ["Algorithms", "Databases", "Teaching"] },
+    stats: [["1st", "of about 100 after year three"], ["11", "teaching assistant roles"]], skillsTitle: "Skills I learned in my BSc", skills: ["Algorithms", "Data structures", "Databases", "Operating systems", "Computer networks", "Compilers", "Software engineering", "Teaching"] },
   { name: "Ostadkar", when: "Aug 2021 – Mar 2022 · Frontend Developer", color: C.yellow, prop: "house",
     text: "My first engineering job: apps for booking home services, for customers and for the back office.",
-    stats: [["7 months", "in an agile team"], ["1", "shared design system"]], skills: ["React", "TypeScript", "Redux", "Storybook", "Jest"] },
+    stats: [["7 months", "in an agile team"], ["1", "shared design system"]], skills: ["React", "TypeScript", "Redux", "Design systems", "Storybook", "Jest", "Lerna", "Rollup", "Code review"] },
   { name: "Balad", when: "Mar – Nov 2022 · Frontend Developer", color: C.yellow, prop: "pin",
     text: "Maps, places and navigation. I built new features, cut loading times and packaged a design system.",
-    stats: [["10M+", "monthly users"]], skills: ["Next.js", "Material UI", "Web performance", "CI/CD"] },
+    stats: [["10M+", "monthly users"]], skills: ["Next.js", "React", "TypeScript", "Material UI", "Server-side rendering", "Core Web Vitals", "SEO", "Design systems", "CI/CD"] },
   { name: "Gamein", when: "Aug 2022 – May 2023 · Volunteer", color: C.mint, prop: "gamepad",
     text: "A live multiplayer game about running a supply chain. I built the whole frontend, from login to leaderboard.",
-    stats: [["3,000+", "real-time players"]], skills: ["WebSockets", "SVG", "Nginx"] },
+    stats: [["3,000+", "real-time players"]], skills: ["React", "JavaScript", "WebSockets", "Real-time interfaces", "SVG", "Docker", "Nginx"] },
   { name: "Divar", when: "Nov 2022 – Aug 2025 · Frontend Engineer", color: C.yellow, prop: "chat",
     text: "A huge classifieds platform. I owned Chat and the design system, and started the accessibility work with blind users.",
-    stats: [["50M+", "users overall"], ["Sole owner", "of the Chat system"]], skills: ["Accessibility", "Design systems", "PWA", "Kubernetes", "On-call"] },
+    stats: [["50M+", "users overall"], ["Sole owner", "of the Chat system"]], skills: ["React", "TypeScript", "Design systems", "Accessibility", "WebSockets", "PWA", "Testing", "Sentry", "Docker", "Kubernetes", "CI/CD", "Design documents", "On-call", "Hiring"] },
   { name: "TU Dresden", when: "Oct 2024 – now · MSc student", color: C.blue, prop: "cap",
     text: "Computational Modeling and Simulation, with a focus on visual computing.",
-    stats: [["1.0", "in Visual Computing Basics, the best grade"], ["SECAI", "scholarship"]], skillsTitle: "Skills I learned at TU Dresden", skills: ["C++", "OpenCV", "PyTorch", "D3.js"] },
+    stats: [["1.0", "in Visual Computing Basics, the best grade"], ["SECAI", "scholarship"]], skillsTitle: "Skills I learned at TU Dresden", skills: ["C++", "Python", "OpenCV", "PyTorch", "D3.js", "Computer graphics", "Data visualization", "User interface design"] },
   { name: "NFDI4Earth", when: "Aug 2025 – Jul 2026 · Full-Stack Developer", color: C.yellow, prop: "globe",
     text: "A search platform and knowledge graph for Earth science. I worked on the backend and the whole frontend.",
-    stats: [["910k", "datasets on the platform"]], skills: ["Python", "FastAPI", "Redis", "SPARQL", "Playwright"] },
+    stats: [["910k", "datasets on the platform"]], skills: ["Python", "FastAPI", "React", "TypeScript", "Redis", "SPARQL", "Knowledge graphs", "Message brokers", "Playwright", "GitLab CI"] },
   { name: "Interactive Media Lab", when: "Aug 2025 – Jul 2026 · Frontend Developer", color: C.coral, prop: "graph",
     text: "Tools that let researchers see and explore very large graphs.",
-    stats: [["2", "research tools improved"], ["1", "co-written paper"]], skillsTitle: "Skills I used at the lab", skills: ["Graph visualization", "Research"],
+    stats: [["2", "research tools improved"], ["1", "co-written paper"]], skillsTitle: "Skills I used at the lab", skills: ["TypeScript", "JavaScript", "Graph visualization", "Search and navigation", "Performance", "Docker", "Research"],
     links: [["See the visualizer", "https://github.com/imldresden/nev"], ["Read the paper", "https://ceur-ws.org/Vol-4230/dl-paper21.pdf"]] },
   { name: "Network simulation", when: "Aug 2026 – now · Software Engineer, TU Dresden", color: C.coral, prop: "mast",
     text: "5G and time-sensitive networks. My code keeps a stream alive when a network path fails.",
-    stats: [["INET 4.8.0", "ships my code"]], skillsTitle: "Skills I use for this work", skills: ["OMNeT++", "5G and TSN", "Open source"],
+    stats: [["INET 4.8.0", "ships my code"]], skillsTitle: "Skills I use for this work", skills: ["C++", "Python", "OMNeT++", "5G", "TSN", "IEEE 802.1CB", "Raspberry Pi", "Data analysis", "Open source"],
     links: [["Break a network", "simulator/"], ["See the code", "https://github.com/inet-framework/inet/pull/1426"]] },
   { name: "YETI Fellowship", when: "Oct 2026 – now · IT Team Lead", color: C.mint, prop: "yeti",
     text: "I lead the IT team and look after the website, the applications portal and the infrastructure.",
-    stats: [["About 5", "people in the team"]], skillsTitle: "Skills I use at YETI", skills: ["Team leadership", "OKRs", "Web security"] },
+    stats: [["5", "people in the team"]], skillsTitle: "Skills I use at YETI", skills: ["Team leadership", "OKRs and KPIs", "Needs analysis", "Interviewing", "Web security", "Networking", "Google Workspace", "IT support"] },
   { name: "AI engineering", when: "2026 – now · What I’m going deeper into", color: C.mint, prop: "chip",
     text: "Apps built on language models, with retrieval, agents and well-chosen context.",
-    stats: [["3", "DeepLearning.AI courses completed"]], skillsTitle: "Skills I’m building now", skills: ["RAG", "AI agents", "LangChain", "Vector databases", "LLM APIs"],
+    stats: [["3", "DeepLearning.AI courses completed"]], skillsTitle: "Skills I’m building now", skills: ["RAG", "AI agents", "Context engineering", "LangChain", "LlamaIndex", "Vector databases", "LLM APIs", "Structured outputs", "Hugging Face", "Streamlit"],
     links: [["See SceneSage", "https://github.com/Afshin-Zanganeh/SceneSage"]] },
   { name: "Say hello!", when: "End of the line, for now", color: C.yellow, prop: "letter",
     text: "You made it to sunrise. Thanks for driving! I’d love to hear what you’re building.",
@@ -50,11 +50,9 @@ const FAR = 1500, NEAR = 1900, TOP_SPEED = 900;
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
 
 const landmarks = (x) => g(x, DECK, 1, g(300, 0, 1.25, A.castle(C.near, C.yellow)) + g(1010, 0, 1.8, A.frauenkirche(C.near, C.yellow)) + g(1560, 0, 1.5, A.hofkirche(C.near, C.yellow)));
-// Shorter posts on phones leave room for the card above.
-const POST = innerWidth < innerHeight * 0.8 ? 98 : 128;
 const sign = (s, i) => {
   const w = Math.max(120, s.name.length * 13.5 + 40);
-  return g(i * GAP + STOP_X + 40, DECK, 1, `<path d="M0 0V-${POST}" stroke="#8b9bb3" stroke-width="6"/><rect x="${-w / 2}" y="${-POST - 46}" width="${w}" height="48" rx="9" fill="${s.color}" stroke="${C.ink}" stroke-width="4"/><text y="${-POST - 14}" font-size="25" text-anchor="middle" fill="${C.ink}">${s.name}</text>`) + g(i * GAP + STOP_X + 260, DECK, 1.15, A.props[s.prop]);
+  return g(i * GAP + STOP_X + 40, DECK, 1, `<g class="sign"><path d="M0 0V-128" stroke="#8b9bb3" stroke-width="6"/><rect x="${-w / 2}" y="-174" width="${w}" height="48" rx="9" fill="${s.color}" stroke="${C.ink}" stroke-width="4"/><text y="-142" font-size="25" text-anchor="middle" fill="${C.ink}">${s.name}</text></g>`) + g(i * GAP + STOP_X + 260, DECK, 1.15, A.props[s.prop]);
 };
 $("scene").innerHTML = `<rect id="sky" x="-1200" width="3600" height="700"/><g id="stars">${A.stars(45, 1200, 380, 29)}</g>
 <circle id="disc" cx="860" r="150"/>

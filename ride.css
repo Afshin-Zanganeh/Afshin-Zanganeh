@@ -49,4 +49,7 @@ ol button:hover span,ol button:focus-visible span{opacity:1}
 noscript{position:fixed;inset:40px;color:var(--cream)}noscript a{color:inherit}
 @media (max-width:760px){body{font-size:17px}article{padding:12px 18px 14px;border-top-width:9px}#hint{display:none}#board{position:static;width:auto;margin-top:8px;padding:6px 18px 11px;border-top-width:6px}#skills{margin-top:6px;gap:5px}#skills li{font-size:15px;padding:2px 8px}h2{font-size:18px}.stats{margin-top:10px;padding-top:8px}.stats dd{font-size:28px}.controls{gap:8px}button{padding:10px 14px}}
 @media (max-height:560px) and (min-width:761px){article{max-width:46vw;padding:10px 18px 12px}h1{font-size:28px}body{font-size:16px}article .who,article:has(.links) .stats{display:none}.stats dd{font-size:24px}.stats{margin-top:8px;padding-top:6px}#board{padding:6px 14px 10px;border-top-width:8px}h2{font-size:18px}#skills{margin-top:6px;gap:5px}#skills li{font-size:14px;padding:2px 8px}}
+/* On phones the card already names the stop, so the sign makes room for it. */
+@media (max-width:760px),(max-height:560px){.sign{display:none}}
+@media (max-width:760px) and (max-height:740px){article .who,article:has(.links) .stats{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
