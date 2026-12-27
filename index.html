@@ -3,58 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vector recovery simulator</title>
-<meta name="description" content="Cut network paths and watch IEEE 802.1CB vector recovery keep frames flowing.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 16 16%27%3E%3Crect width=%2716%27 height=%2716%27 rx=%273%27 fill=%27%230f766e%27/%3E%3C/svg%3E">
-<link rel="stylesheet" href="style.css">
+<title>Line 11: Afshin Zanganeh</title>
+<meta name="description" content="Drive a Dresden tram through the career of Afshin Zanganeh, software engineer.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='4' fill='%23ffd23f'/%3E%3Cpath d='M3 4h4v4H3zM9 4h4v4H9z' fill='%230b1626'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="ride.css">
 </head>
 <body>
+<svg id="scene" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg>
 <main>
-  <header>
-    <h1>Can you interrupt this stream?</h1>
-    <p>Every frame is sent over two network paths. The merge point passes the first copy and drops the rest, using the vector recovery algorithm from IEEE 802.1CB. Cut a path and see what reaches the receiver.</p>
-  </header>
-
-  <div class="bar" role="group" aria-label="Scenario" id="scenarios"></div>
-  <p id="caption" role="status"></p>
-
-  <section class="stage" aria-label="Network">
-    <svg id="net" viewBox="0 0 900 230" role="img" aria-label="Frames travel from the sender over paths A and B to the merge point and on to the receiver"></svg>
-    <div class="bar">
-      <button id="cutA" class="cut" aria-pressed="false">Cut path A</button>
-      <button id="cutB" class="cut" aria-pressed="false">Cut path B</button>
-      <span class="gap"></span>
-      <button id="play">Pause</button>
-      <button id="step">Step</button>
-      <button id="restart">Restart</button>
-    </div>
-  </section>
-
-  <section>
-    <h2>What happened to each frame</h2>
-    <div class="scroll"><svg id="strip" viewBox="0 0 900 132" role="img" aria-label="Outcome of the most recent frames on path A, path B and at the receiver"></svg></div>
-    <ul class="legend">
-      <li><i class="k passed"></i>Passed on</li><li><i class="k duplicate"></i>Duplicate, dropped</li>
-      <li><i class="k rogue">!</i>Rogue, outside the history</li><li><i class="k lost">×</i>Lost or missing</li>
-    </ul>
-    <dl id="counts"></dl>
-  </section>
-
-  <section>
-    <h2>What the merge point remembers</h2>
-    <p>One bit for each recent sequence number: filled if a copy was already passed on.</p>
-    <div id="history"></div>
-  </section>
-
-  <section>
-    <h2>Settings</h2>
-    <div class="settings" id="settings"></div>
-  </section>
-
-  <footer>
-    <p>By <a href="https://github.com/Afshin-Zanganeh">Afshin Zanganeh</a>, who contributed vector recovery to the INET network simulator (<a href="https://github.com/inet-framework/inet/pull/1426">pull request</a>, released in <a href="https://github.com/inet-framework/inet/releases/tag/v4.8.0">INET 4.8.0</a>). The recovery logic here is a <a href="https://github.com/Afshin-Zanganeh/Afshin-Zanganeh/blob/main/simulator/recovery.js">JavaScript port</a> of that code. The network around it is simplified: time moves in whole frame periods.</p>
-  </footer>
+  <article id="card" aria-live="polite"></article>
+  <nav aria-label="Drive the tram">
+    <button id="back">← Back</button>
+    <button id="next" class="go">Next stop →</button>
+    <button id="bell" aria-label="Ring the bell">Ding!</button>
+    <ol id="dots" aria-label="Stops"></ol>
+  </nav>
+  <p id="hint">Scroll, drag or use the arrow keys to drive</p>
 </main>
-<script type="module" src="app.js"></script>
+<script type="module" src="ride.js"></script>
+<noscript>This page needs JavaScript. You can read the same information on <a href="https://github.com/Afshin-Zanganeh">my GitHub profile</a>.</noscript>
 </body>
 </html>
